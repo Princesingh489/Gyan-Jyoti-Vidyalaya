@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gyan Jyoti Vidyalaya | CBSE Curriculum English Medium School</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Top Info Bar -->
+  <div class="top-bar">
+    <div class="container">
+      <div class="top-bar-info">
+        <span><strong>CBSE Status:</strong> To be Affiliated</span>
+        <span><strong>Reg. No:</strong> 22012782021923165116</span>
+        <span><strong>Phone:</strong> +91 7070435325</span>
+        <span><strong>Email:</strong> Gyanjyotividyalaya11@gmail.com</span>
+      </div>
+      <a href="#admissions" class="top-bar-badge">Admissions Open 2026–27</a>
+    </div>
+  </div>
+
+  <!-- Header & Navigation -->
+  <header>
+    <div class="container nav-wrapper">
+      <a href="index.html" class="logo">
+        <div class="logo-icon">GJV</div>
+        <div class="logo-text">
+          <h1>Gyan Jyoti Vidyalaya</h1>
+          <p>Run by Gyan Jyoti Charitable Trust | English Medium (Co-Ed)</p>
+        </div>
+      </a>
+      <button class="mobile-menu-btn" onclick="toggleMenu()" aria-label="Menu">&#9776;</button>
+      <nav>
+        <ul id="nav-menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#branches">Branches</a></li>
+          <li><a href="#facilities">Facilities</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#admissions">Admissions</a></li>
+          <li><a href="#contact">Contact</a></li>
+          <li><a href="disclosure.html" class="btn-disclosure">Mandatory Disclosure</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero Slider -->
+  <div id="home" class="hero-slider">
+    <div class="slide active" style="background-image: url('images/annual-day-4.jpg');">
+      <div class="slide-content">
+        <h2>We Design and Shape a Brighter Future for <span class="hero-underline">Your Child</span></h2>
+        <p>At Gyan Jyoti Vidyalaya (Hajipur &amp; Mirza Nagar), we empower students with quality CBSE-curriculum education, strong moral values, and an environment that inspires excellence.</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="#admissions" class="btn btn-primary">APPLY NOW</a>
+          <a href="#facilities" class="btn btn-outline">OUR ACADEMICS</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('images/trip-1.jpg'); background-position: center 55%;">
+      <div class="slide-content">
+        <h2>Learning Beyond <span class="hero-underline">Classrooms</span></h2>
+        <p>Educational tours, cultural programs, sports, and holistic development for every student across both campuses.</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="#gallery" class="btn btn-primary">EXPLORE GALLERY</a>
+          <a href="#branches" class="btn btn-outline">OUR BRANCHES</a>
+        </div>
+      </div>
+    </div>
+    <div class="slide" style="background-image: url('images/annual-day-2.jpg');">
+      <div class="slide-content">
+        <h2>Nurturing Talent &amp; <span class="hero-underline">Discipline</span></h2>
+        <p>Two dedicated branches in Hajipur (Nursery to X) and Mirza Nagar (Nursery to VIII) with experienced teachers and modern facilities.</p>
+        <div style="display: flex; gap: 14px; flex-wrap: wrap;">
+          <a href="#admissions" class="btn btn-primary">APPLY NOW</a>
+          <a href="disclosure.html" class="btn btn-outline">MANDATORY DISCLOSURE</a>
+        </div>
+      </div>
+    </div>
+    <button class="slider-btn slider-prev" onclick="changeSlide(-1)" aria-label="Previous">&#10094;</button>
+    <button class="slider-btn slider-next" onclick="changeSlide(1)" aria-label="Next">&#10095;</button>
+  </div>
+
+  <!-- Announcement Ticker -->
+  <div class="ticker-bar">
+    <div class="container ticker-flex">
+      <span class="ticker-label">LATEST</span>
+      <marquee behavior="scroll" direction="left" scrollamount="5">
+        Admissions Open for Session 2026–27 (Limited Seats) at Hajipur (Nursery to X) &amp; Mirza Nagar (Nursery to VIII) | Hostel &amp; Transport Facilities Available | Contact: 7070435325
+      </marquee>
+    </div>
+  </div>
+
+  <!-- Quick Stats Bar -->
+  <div class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat-item">
+        <h3>2</h3>
+        <p>Campuses (Hajipur &amp; Mirza Nagar)</p>
+      </div>
+      <div class="stat-item">
+        <h3>Nursery – X</h3>
+        <p>CBSE Curriculum (English Medium)</p>
+      </div>
+      <div class="stat-item">
+        <h3>24x7</h3>
+        <p>CCTV Surveillance &amp; Safety</p>
+      </div>
+      <div class="stat-item">
+        <h3>Hostel &amp; Van</h3>
+        <p>Residential &amp; Transport Facilities</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Director's Message & Notice Board -->
+  <section id="about">
+    <div class="container two-col">
+      <div class="card">
+        <h3>Director's Message</h3>
+        <p style="margin-bottom: 12px;">
+          Welcome to <strong>Gyan Jyoti Vidyalaya</strong>, run by the <strong>Gyan Jyoti Charitable Trust</strong>.
+        </p>
+        <p style="margin-bottom: 12px;">
+          Our mission is to provide quality, value-based CBSE education in a disciplined and supportive English-medium environment. With smart classes, computer education, personal attention to every student, and safe transport &amp; hostel facilities, we strive to help every child realize their dream.
+        </p>
+        <p>
+          <strong>— Mr. Ajit Kumar Singh</strong><br />
+          <span style="color: var(--text-muted); font-size: 0.9rem;">Director, Gyan Jyoti Vidyalaya</span>
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Notice Board &amp; Updates</h3>
+        <ul class="notice-list">
+          <li>
+            <span class="notice-date">Admission</span>
+            Admissions Open for Session 2026–27 (Hajipur &amp; Mirza Nagar).
+          </li>
+          <li>
+            <span class="notice-date">Facility</span>
+            Hostel &amp; School Van Transport available for students.
+          </li>
+          <li>
+            <span class="notice-date">Event</span>
+            Annual Day &amp; Educational Trip highlights added to Gallery.
+          </li>
+          <li>
+            <span class="notice-date">Media</span>
+            Gyan Jyoti Vidyalaya featured in Prabhat Khabar newspaper.
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Our Two Branches -->
+  <section id="branches">
+    <div class="container">
+      <div class="section-title">
+        <h2>Our School Branches</h2>
+        <p>Quality CBSE-curriculum education across two campuses</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <h3>1st Branch: Hajipur</h3>
+          <p style="margin-bottom: 8px;"><strong>Classes:</strong> Nursery to Class X (English Medium)</p>
+          <p style="margin-bottom: 8px;"><strong>Address:</strong> Kachahari Road (Old Guru Vashishtha School Campus), Hajipur</p>
+          <p style="margin-bottom: 14px;"><strong>Contact:</strong> 7070435325, 9576442589</p>
+          <a href="#admissions" class="btn btn-primary" style="font-size: 0.88rem; padding: 8px 16px;">Enquire for Hajipur</a>
+        </div>
+        <div class="card">
+          <h3>2nd Branch: Mirza Nagar</h3>
+          <p style="margin-bottom: 8px;"><strong>Classes:</strong> Nursery to Std. VIII (English Medium, Co-Ed)</p>
+          <p style="margin-bottom: 8px;"><strong>Address:</strong> Mirza Nagar, Pachhiyari Tola, Near Brahma Sthan</p>
+          <p style="margin-bottom: 14px;"><strong>Contact:</strong> 7070435325, 9955161360</p>
+          <a href="#admissions" class="btn btn-primary" style="font-size: 0.88rem; padding: 8px 16px;">Enquire for Mirza Nagar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Special Features & Facilities -->
+  <section id="facilities">
+    <div class="container">
+      <div class="section-title">
+        <h2>Why Choose Gyan Jyoti Vidyalaya?</h2>
+        <p>Key features and student-friendly facilities</p>
+      </div>
+      <div class="grid-3">
+        <div class="feature-card">
+          <div class="feature-icon">💻</div>
+          <h3>Smart Class &amp; Computer Lab</h3>
+          <p>Modern computer education and smart classrooms for interactive learning.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">👩‍🏫</div>
+          <h3>Experienced Teachers</h3>
+          <p>Qualified faculty with special attention to weak students and discipline.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🚌</div>
+          <h3>Transport &amp; CCTV</h3>
+          <p>Safe school van facility and 24x7 CCTV camera surveillance on campus.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🏠</div>
+          <h3>Hostel Facility</h3>
+          <p>Clean, disciplined, and caring hostel accommodation for outstation students.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🎨</div>
+          <h3>Sports, Art &amp; Music</h3>
+          <p>Regular sports, art &amp; craft, dance, music, and cultural celebrations.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💧</div>
+          <h3>Pure Drinking Water</h3>
+          <p>Clean, hygienic campus with pure drinking water and affordable fees.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Interactive Photo Gallery -->
+  <section id="gallery">
+    <div class="container">
+      <div class="section-title">
+        <h2>School Photo Gallery</h2>
+        <p>Moments from our Annual Day, School Trips, Activities, and News</p>
+      </div>
+
+      <div class="filter-bar">
+        <button class="filter-btn active" onclick="filterGallery('all', this)">All Photos</button>
+        <button class="filter-btn" onclick="filterGallery('annual', this)">Annual Day</button>
+        <button class="filter-btn" onclick="filterGallery('trip', this)">School Trips</button>
+        <button class="filter-btn" onclick="filterGallery('activity', this)">Activities</button>
+        <button class="filter-btn" onclick="filterGallery('news', this)">In The News</button>
+        <button class="filter-btn" onclick="filterGallery('banner', this)">Admissions</button>
+      </div>
+
+      <div class="gallery-grid" id="gallery-grid">
+        <div class="gallery-item" data-cat="annual" onclick="openLightbox(this)">
+          <img src="images/annual-day-4.jpg" alt="Annual Day Lamp Lighting" />
+          <div class="gallery-caption">Annual Day — Lamp Lighting Ceremony</div>
+        </div>
+        <div class="gallery-item" data-cat="annual" onclick="openLightbox(this)">
+          <img src="images/annual-day-2.jpg" alt="Annual Day Trophy" />
+          <div class="gallery-caption">Annual Day — Trophy Distribution</div>
+        </div>
+        <div class="gallery-item" data-cat="annual" onclick="openLightbox(this)">
+          <img src="images/annual-day-3.jpg" alt="Annual Day Certificates" />
+          <div class="gallery-caption">Annual Day — Certificate Winners</div>
+        </div>
+        <div class="gallery-item" data-cat="annual" onclick="openLightbox(this)">
+          <img src="images/annual-day-5.jpg" alt="Annual Day Students" />
+          <div class="gallery-caption">Annual Day — Young Achievers</div>
+        </div>
+        <div class="gallery-item" data-cat="annual" onclick="openLightbox(this)">
+          <img src="images/annual-day-1.jpg" alt="Certificate Presentation" />
+          <div class="gallery-caption">Director Mr. Ajit Kr. Singh with Students</div>
+        </div>
+
+        <div class="gallery-item" data-cat="trip" onclick="openLightbox(this)">
+          <img src="images/trip-1.jpg" alt="School Trip 1" />
+          <div class="gallery-caption">Teachers &amp; Students on Educational Trip</div>
+        </div>
+        <div class="gallery-item" data-cat="trip" onclick="openLightbox(this)">
+          <img src="images/trip-2.jpg" alt="School Trip 2" />
+          <div class="gallery-caption">School Excursion Group Photo</div>
+        </div>
+        <div class="gallery-item" data-cat="trip" onclick="openLightbox(this)">
+          <img src="images/trip-3.jpg" alt="School Trip 3" />
+          <div class="gallery-caption">Students at Heritage Monument</div>
+        </div>
+        <div class="gallery-item" data-cat="trip" onclick="openLightbox(this)">
+          <img src="images/trip-4.jpg" alt="School Trip 4" />
+          <div class="gallery-caption">Educational Tour Memories</div>
+        </div>
+        <div class="gallery-item" data-cat="trip" onclick="openLightbox(this)">
+          <img src="images/trip-5.jpg" alt="School Trip 5" />
+          <div class="gallery-caption">Cultural Visit During School Trip</div>
+        </div>
+
+        <div class="gallery-item" data-cat="activity" onclick="openLightbox(this)">
+          <img src="images/activity-1.jpg" alt="Cultural Activity 1" />
+          <div class="gallery-caption">Extracurricular Cultural Dress-Up</div>
+        </div>
+        <div class="gallery-item" data-cat="activity" onclick="openLightbox(this)">
+          <img src="images/activity-2.jpg" alt="Cultural Activity 2" />
+          <div class="gallery-caption">Janmashtami &amp; Festival Celebration</div>
+        </div>
+        <div class="gallery-item" data-cat="activity" onclick="openLightbox(this)">
+          <img src="images/activity-3.jpg" alt="Cultural Activity 3" />
+          <div class="gallery-caption">Students in Traditional Attire</div>
+        </div>
+
+        <div class="gallery-item" data-cat="news" onclick="openLightbox(this)">
+          <img src="images/news-1.jpg" alt="Newspaper Coverage" />
+          <div class="gallery-caption">Prabhat Khabar — Foundation Day Coverage</div>
+        </div>
+
+        <div class="gallery-item" data-cat="banner" onclick="openLightbox(this)">
+          <img src="images/hajipur-banner.jpg" alt="Hajipur Branch Banner" />
+          <div class="gallery-caption">Hajipur Branch — Admissions Open</div>
+        </div>
+        <div class="gallery-item" data-cat="banner" onclick="openLightbox(this)">
+          <img src="images/admission-banner.jpg" alt="Mirza Nagar Branch Banner" />
+          <div class="gallery-caption">Mirza Nagar Branch — Admissions Open</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Online Admission Enquiry Form -->
+  <section id="admissions">
+    <div class="container">
+      <div class="section-title">
+        <h2>Online Admission Enquiry (2026–27)</h2>
+        <p>Fill out the form below and our school office will contact you</p>
+      </div>
+      <div class="card" style="max-width: 800px; margin: 0 auto;">
+        <form onsubmit="submitEnquiry(event)">
+          <div class="form-grid">
+            <div class="form-group">
+              <label>Student Name *</label>
+              <input type="text" id="studentName" required placeholder="Enter student's full name" />
+            </div>
+            <div class="form-group">
+              <label>Parent / Guardian Phone *</label>
+              <input type="tel" id="parentPhone" required placeholder="10-digit mobile number" />
+            </div>
+            <div class="form-group">
+              <label>Select Branch *</label>
+              <select id="branchSelect" required>
+                <option value="">-- Choose Branch --</option>
+                <option value="Hajipur">1st Branch: Hajipur (Nursery to X)</option>
+                <option value="Mirza Nagar">2nd Branch: Mirza Nagar (Nursery to VIII)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Class Applying For *</label>
+              <select id="classSelect" required>
+                <option value="">-- Choose Class --</option>
+                <option>Nursery / LKG / UKG</option>
+                <option>Class I to V</option>
+                <option>Class VI to VIII</option>
+                <option>Class IX to X (Hajipur Only)</option>
+              </select>
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary">Submit Admission Enquiry</button>
+          <p id="formMsg" style="margin-top: 12px; font-weight: 600; color: #15803d; display: none;"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h4>Gyan Jyoti Vidyalaya</h4>
+          <p style="font-size: 0.9rem; margin-bottom: 10px;">
+            Run by Gyan Jyoti Charitable Trust<br />
+            Reg. No: 22012782021923165116<br />
+            Director: Mr. Ajit Kumar Singh
+          </p>
+          <p style="font-size: 0.88rem;">
+            <a href="https://www.youtube.com/@gyanjyotividyalayakachahar8562" target="_blank" style="color: #fbbf24;">YouTube Channel</a> |
+            <span style="color: #fbbf24;">Instagram: @ak.singh.7070</span>
+          </p>
+        </div>
+        <div>
+          <h4>1st Branch: Hajipur</h4>
+          <ul>
+            <li>Kachahari Road (Old Guru Vashishtha School Campus), Hajipur</li>
+            <li>Classes: Nursery to Class X</li>
+            <li>Phone: 7070435325, 9576442589</li>
+          </ul>
+        </div>
+        <div>
+          <h4>2nd Branch: Mirza Nagar</h4>
+          <ul>
+            <li>Mirza Nagar, Pachhiyari Tola, Near Brahma Sthan</li>
+            <li>Classes: Nursery to Std. VIII</li>
+            <li>Phone: 7070435325, 9955161360</li>
+            <li>Email: Gyanjyotividyalaya11@gmail.com</li>
+          </ul>
+        </div>
+      </div>
+      <div style="margin-bottom: 24px; border-radius: 8px; overflow: hidden;">
+        <iframe
+          title="Gyan Jyoti Vidyalaya Hajipur Location"
+          src="https://www.google.com/maps?q=25.691570,85.209838&z=17&output=embed"
+          width="100%"
+          height="220"
+          style="border: 0;"
+          loading="lazy">
+        </iframe>
+      </div>
+      <div class="footer-bottom">
+        &copy; 2026 Gyan Jyoti Vidyalaya. All Rights Reserved. | <a href="disclosure.html" style="color: #fbbf24;">Mandatory Public Disclosure</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Quick Actions -->
+  <div class="floating-actions">
+    <a href="https://wa.me/917070435325" target="_blank" class="float-btn float-whatsapp" title="WhatsApp Us" aria-label="WhatsApp Us">
+      <svg viewBox="0 0 32 32" width="26" height="26" fill="white" aria-hidden="true">
+        <path d="M16 3C8.82 3 3 8.82 3 16c0 2.29.6 4.52 1.74 6.49L3 29l6.69-1.71A12.93 12.93 0 0 0 16 29c7.18 0 13-5.82 13-13S23.18 3 16 3zm0 23.6c-2.06 0-4.08-.55-5.84-1.6l-.42-.25-3.97 1.01 1.06-3.87-.27-.44A10.56 10.56 0 0 1 5.4 16c0-5.85 4.75-10.6 10.6-10.6S26.6 10.15 26.6 16 21.85 26.6 16 26.6zm5.82-7.93c-.32-.16-1.89-.93-2.18-1.04-.29-.11-.5-.16-.71.16-.21.32-.82 1.04-1 1.25-.18.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.59-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.18.21-.32.32-.53.11-.21.05-.4-.03-.56-.08-.16-.71-1.72-.98-2.36-.26-.62-.52-.54-.71-.55h-.61c-.21 0-.56.08-.85.4-.29.32-1.12 1.09-1.12 2.66s1.15 3.09 1.31 3.3c.16.21 2.26 3.45 5.47 4.84.76.33 1.36.53 1.82.67.76.24 1.46.21 2.01.13.61-.09 1.89-.77 2.15-1.52.27-.75.27-1.39.19-1.52-.08-.13-.29-.21-.61-.37z"/>
+      </svg>
+    </a>
+    <a href="tel:+917070435325" class="float-btn float-call" title="Call Us">&#128222;</a>
+    <a href="#home" class="float-btn float-top" title="Back to Top">&#8679;</a>
+  </div>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" onclick="closeLightbox()">
+    <button class="lightbox-close" onclick="closeLightbox()">&times;</button>
+    <img id="lightbox-img" src="" alt="Preview" />
+  </div>
+
+  <!-- First-Visit Admission Popup -->
+  <div class="popup-overlay" id="admissionPopup">
+    <div class="popup-box">
+      <button class="popup-close" onclick="closePopup()" aria-label="Close">&times;</button>
+      <div class="popup-header">
+        <div class="popup-header-badge">GJV</div>
+        <div class="popup-header-text">
+          <h4>GYAN JYOTI VIDYALAYA</h4>
+          <p>Hajipur &amp; Mirza Nagar | CBSE Curriculum (To be Affiliated)</p>
+        </div>
+      </div>
+      <img src="images/annual-day-5.jpg" alt="Gyan Jyoti Vidyalaya Students" />
+      <div class="popup-body">
+        <h3>ADMISSIONS OPEN <span>2026–27</span></h3>
+        <a href="#admissions" class="btn btn-primary" style="background: #5b2c6f; border-radius: 6px;" onclick="closePopup()">ENROLL NOW</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Mobile Menu
+    function toggleMenu() {
+      document.getElementById("nav-menu").classList.toggle("show");
+    }
+
+    // Hero Slider
+    let currentSlide = 0;
+    const slides = document.querySelectorAll(".slide");
+    function changeSlide(dir) {
+      slides[currentSlide].classList.remove("active");
+      currentSlide = (currentSlide + dir + slides.length) % slides.length;
+      slides[currentSlide].classList.add("active");
+    }
+    setInterval(() => changeSlide(1), 5000);
+
+    // Gallery Filter
+    function filterGallery(cat, btn) {
+      document.querySelectorAll(".filter-btn").forEach(b => b.classList.remove("active"));
+      btn.classList.add("active");
+      document.querySelectorAll(".gallery-item").forEach(item => {
+        item.style.display = (cat === "all" || item.dataset.cat === cat) ? "block" : "none";
+      });
+    }
+
+    // Lightbox
+    function openLightbox(el) {
+      document.getElementById("lightbox-img").src = el.querySelector("img").src;
+      document.getElementById("lightbox").classList.add("open");
+    }
+    function closeLightbox() {
+      document.getElementById("lightbox").classList.remove("open");
+    }
+
+    // Admission Form -> Direct to WhatsApp
+    function submitEnquiry(e) {
+      e.preventDefault();
+      const name = document.getElementById("studentName").value;
+      const phone = document.getElementById("parentPhone").value;
+      const branch = document.getElementById("branchSelect").value;
+      const cls = document.getElementById("classSelect").value;
+      const msg = document.getElementById("formMsg");
+      msg.textContent = `Thank you! Redirecting to WhatsApp for ${name} (${branch} Branch)...`;
+      msg.style.display = "block";
+
+      const text = `Hello Gyan Jyoti Vidyalaya,%0A*New Admission Enquiry (2026-27)*%0A• Student Name: ${encodeURIComponent(name)}%0A• Parent Phone: ${encodeURIComponent(phone)}%0A• Branch: ${encodeURIComponent(branch)}%0A• Class: ${encodeURIComponent(cls)}`;
+      window.open(`https://wa.me/917070435325?text=${text}`, "_blank");
+      e.target.reset();
+    }
+
+    // First-Visit Admission Popup
+    function closePopup() {
+      document.getElementById("admissionPopup").classList.remove("open");
+    }
+    window.addEventListener("load", () => {
+      if (!sessionStorage.getItem("gjvPopupShown")) {
+        setTimeout(() => {
+          document.getElementById("admissionPopup").classList.add("open");
+          sessionStorage.setItem("gjvPopupShown", "1");
+        }, 600);
+      }
+    });
+  </script>
+</body>
+</html>
